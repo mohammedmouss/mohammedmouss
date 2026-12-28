@@ -1,24 +1,11 @@
-<a href="https://mohammedmoussaoui.be"><img src="terminal.svg" width="860" alt="Terminal: Mohammed Moussaoui, web designer and full-stack developer, Belgium. ls ~/projects: Permission denied. Nice try ;) The good stuff lives in private repos."></a>
+<a href="https://mohammedmoussaoui.be/terminal"><img src="terminal.svg" width="860" alt="Terminal of Mohammed Moussaoui, web designer and full-stack developer, Belgium. Skills: PHP, JavaScript, MySQL, WordPress, WooCommerce, dashboards, AI assistants, n8n, brand identity, motion design, Google Ads, SEO, hosting and security. ls ~/projects: Permission denied. The good stuff lives in private repos."></a>
 
-### What I work with
+It runs. In your own terminal:
 
-| | |
-|---|---|
-| **Code** | PHP, JavaScript, MySQL, HTML, CSS, Git, Linux |
-| **Websites & UX** | showcase sites, landing pages, WordPress, UI & UX design |
-| **Online shops** | WooCommerce or custom-built, Mollie, Stripe, Bancontact, stock and deliveries |
-| **Web apps** | dashboards, bookings, billing, client areas, API integrations |
-| **AI & automation** | assistants, chatbots, Copilot Studio, n8n, automated workflows |
-| **Design & video** | logos, brand identity, print, signage, motion design, 3D, reels |
-| **Growth** | Google Ads, conversion tracking, SEO, Analytics, newsletters |
-| **Hosting & security** | updates, backups, monitoring, clean-up when something breaks |
+```sh
+curl -L mohammedmoussaoui.be/me
+```
 
-### Things you are allowed to open
+Or [take the keyboard in your browser](https://mohammedmoussaoui.be/terminal) and try `help`, `skills ai`, `ls ~/projects`, `sudo ls ~/projects`.
 
-| | |
-|---|---|
-| [Portfolio](https://mohammedmoussaoui.be) | who I am and what I can build for you |
-| [WA Direct](https://mohammedmoussaoui.be/whatsapp/) | chat on WhatsApp without saving the number |
-| [Design tools](https://mohammedmoussaoui.be/designtools/) | the best web tools for designers, sorted by category |
-
-`contact@mohammedmoussaoui.be`
+[Portfolio](https://mohammedmoussaoui.be) | [LinkedIn](https://www.linkedin.com/in/mohammedmoussaoui)

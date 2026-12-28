@@ -5,14 +5,14 @@
 <text x="28" y="103" xml:space="preserve" class="l" style="animation-delay:1.07s"><tspan class="o">Mohammed Moussaoui</tspan></text>
 <text x="28" y="128" xml:space="preserve" class="l" style="animation-delay:1.29s"><tspan class="d">web designer &amp; full-stack developer, Belgium</tspan></text>
 <text x="28" y="178" xml:space="preserve" class="l" style="animation-delay:1.96s"><tspan class="a">visitor@momo</tspan><tspan class="d">:~$ </tspan><tspan>cat skills.txt</tspan></text>
-<text x="28" y="203" xml:space="preserve" class="l" style="animation-delay:2.18s"><tspan class="a">code        </tspan><tspan>PHP  JavaScript  MySQL  HTML  CSS  Git  Linux</tspan></text>
+<text x="28" y="203" xml:space="preserve" class="l" style="animation-delay:2.18s"><tspan class="a">code        </tspan><tspan>PHP  JavaScript  MySQL  HTML  CSS  Git</tspan></text>
 <text x="28" y="228" xml:space="preserve" class="l" style="animation-delay:2.40s"><tspan class="a">web         </tspan><tspan>websites  landing pages  WordPress  UI &amp; UX design</tspan></text>
-<text x="28" y="253" xml:space="preserve" class="l" style="animation-delay:2.62s"><tspan class="a">shops       </tspan><tspan>WooCommerce  Mollie  Stripe  Bancontact  stock  deliveries</tspan></text>
-<text x="28" y="278" xml:space="preserve" class="l" style="animation-delay:2.84s"><tspan class="a">apps        </tspan><tspan>dashboards  bookings  billing  client areas  APIs</tspan></text>
+<text x="28" y="253" xml:space="preserve" class="l" style="animation-delay:2.62s"><tspan class="a">shops       </tspan><tspan>WooCommerce  custom shops  Mollie  Stripe  Bancontact</tspan></text>
+<text x="28" y="278" xml:space="preserve" class="l" style="animation-delay:2.84s"><tspan class="a">apps        </tspan><tspan>dashboards  billing  stock  client areas  APIs</tspan></text>
 <text x="28" y="303" xml:space="preserve" class="l" style="animation-delay:3.06s"><tspan class="a">ai          </tspan><tspan>assistants  chatbots  Copilot Studio  n8n  automation</tspan></text>
-<text x="28" y="328" xml:space="preserve" class="l" style="animation-delay:3.28s"><tspan class="a">design      </tspan><tspan>logos  brand identity  print  signage</tspan></text>
-<text x="28" y="353" xml:space="preserve" class="l" style="animation-delay:3.50s"><tspan class="a">video       </tspan><tspan>motion design  3D  reels  animation</tspan></text>
-<text x="28" y="378" xml:space="preserve" class="l" style="animation-delay:3.72s"><tspan class="a">growth      </tspan><tspan>Google Ads  SEO  Analytics  newsletters</tspan></text>
+<text x="28" y="328" xml:space="preserve" class="l" style="animation-delay:3.28s"><tspan class="a">design      </tspan><tspan>logos  brand identity  print  shop signage</tspan></text>
+<text x="28" y="353" xml:space="preserve" class="l" style="animation-delay:3.50s"><tspan class="a">video       </tspan><tspan>After Effects  Premiere Pro  motion design  reels</tspan></text>
+<text x="28" y="378" xml:space="preserve" class="l" style="animation-delay:3.72s"><tspan class="a">growth      </tspan><tspan>Google Ads  tracking  SEO  Analytics  newsletters</tspan></text>
 <text x="28" y="403" xml:space="preserve" class="l" style="animation-delay:3.94s"><tspan class="a">ops         </tspan><tspan>hosting  security  backups  monitoring</tspan></text>
 <text x="28" y="453" xml:space="preserve" class="l" style="animation-delay:4.61s"><tspan class="a">visitor@momo</tspan><tspan class="d">:~$ </tspan><tspan>ls ~/projects</tspan></text>
 <text x="28" y="478" xml:space="preserve" class="l" style="animation-delay:4.83s"><tspan class="r">ls: ~/projects: Permission denied</tspan></text>
@@ -21,5 +21,5 @@
 <text x="28" y="553" xml:space="preserve" class="l" style="animation-delay:5.94s"><tspan class="r">visitor is not in the sudoers file. This incident will be reported.</tspan></text>
 <text x="28" y="603" xml:space="preserve" class="l" style="animation-delay:6.61s"><tspan class="a">visitor@momo</tspan><tspan class="d">:~$ </tspan><tspan>echo $HINT</tspan></text>
 <text x="28" y="628" xml:space="preserve" class="l" style="animation-delay:6.83s"><tspan class="a">Nice try ;)  The good stuff lives in private repos.</tspan></text>
-<g class="l" style="animation-delay:7.35s"><text x="28" y="653" xml:space="preserve"><tspan class="a">visitor@momo</tspan><tspan class="d">:~$ </tspan></text><rect class="c" x="174" y="639" width="9" height="18" fill="#FFB21E"/></g>
+<g class="l" style="animation-delay:7.35s"><text x="28" y="653" xml:space="preserve"><tspan class="a">visitor@momo</tspan><tspan class="d">:~$ </tspan><tspan>click to take the keyboard</tspan></text><rect class="c" x="412" y="639" width="9" height="18" fill="#FFB21E"/></g>
 </svg>
